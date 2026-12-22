@@ -11,6 +11,7 @@
 - 🎓 Developed [OPEN UC3M](https://openuc3m.com/)
 - 🐧 Arch Linux user (btw).
 
+<!--
 ### Languages
 
 ![Python](https://img.shields.io/badge/-Python-000?&logo=Python)
@@ -63,3 +64,4 @@
 ![Bison](https://img.shields.io/badge/-Bison-000?&logo=gnu)
 ![Flask](https://img.shields.io/badge/-Flask-000?&logo=Flask)
 ![Node.js](https://img.shields.io/badge/-Node.js-000?&logo=node.js)
+-->
